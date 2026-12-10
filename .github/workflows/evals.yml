@@ -1,0 +1,24 @@
+# Golden-set evals. Runs only on main or when a maintainer starts it by hand.
+name: evals
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  evals:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run evals
+        env:
+          # Separate key with a hard monthly cap (see docs/costs.md)
+          LLM_API_KEY: ${{ secrets.LLM_API_KEY }}
+        run: python evals/run_evals.py
