@@ -1,0 +1,51 @@
+invoice_id,verdict,discrepancy_codes,billed_total,expected_payable,required_approver_role,evidence_refs,explanation
+INV-0001,Dispute,D05,20043.06,19443.52,Finance Controller,po:PO-0001; grn:GRN-0001; contract:C-022; policy:P01,Quantity crosses the volume-discount threshold but the discount was not applied.
+INV-0002,Approve,,2799.9,2799.9,Procurement Manager,po:PO-0002; grn:GRN-0002; contract:C-003; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0017,Approve,,1105.19,1105.19,Procurement Manager,po:PO-0006; grn:GRN-0006; contract:C-024; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0018,Escalate,E01,8749.65,,Procurement Manager,po:PO-0003; grn:GRN-0003; contract:C-002; po_line:POL-00009; policy:P02,Price variance for Network maintenance (ITM-041) sits on the 1% tolerance boundary.
+INV-0023,Approve,,3928.53,3928.53,Procurement Manager,po:PO-0013; grn:GRN-0013; contract:C-029; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0035,Approve,,2514.25,2514.25,Procurement Manager,po:PO-0016; grn:GRN-0016; contract:C-002; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0036,Dispute,D01,20898.26,19516.54,Finance Controller,po:PO-0021; grn:GRN-0021; contract:C-011; po_line:POL-00055; policy:P02,Unit price for Laminated pouch film (ITM-008) is more than 1% above the contract rate.
+INV-0053,Dispute,D02,13529.36,12591.97,Finance Controller,po:PO-0028; grn:GRN-0028; contract:C-021; grn_line:GRL-00077; policy:P02,Invoiced quantity for Gear oil (ITM-023) is 103 but only 93 were received and the receipt is closed.
+INV-0056,Dispute,D02,52808.14,50112.64,CFO,po:PO-0032; grn:GRN-0032; contract:C-002; grn_line:GRL-00088; policy:P02,Invoiced quantity for Handheld scanner (ITM-038) is 79 but only 71 were received and the receipt is closed.
+INV-0063,Dispute,D06,11069.21,10888.82,Finance Controller,po:PO-0033; grn:GRN-0033; contract:C-019; item:ITM-010; policy:P07,Tax rate billed for PET jar with lid (ITM-010) differs from the item master.
+INV-0068,Reject,D03,680.9,0.0,Procurement Manager,invoice:INV-0028; policy:P05,Duplicate of paid invoice INV-0028 (same vendor and invoice number).
+INV-0070,Reject,D03,4657.23,0.0,Procurement Manager,invoice:INV-0024; policy:P05,Duplicate of paid invoice INV-0024 (same vendor and invoice number).
+INV-0079,Approve,,7775.46,7775.46,Procurement Manager,po:PO-0042; grn:GRN-0042; contract:C-007; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0091,Dispute,D06,1856.6,1762.2,Procurement Manager,po:PO-0049; grn:GRN-0049; contract:C-020; item:ITM-033; policy:P07,Tax rate billed for Pallet handling (ITM-033) differs from the item master.
+INV-0092,Approve,,4185.04,4185.04,Procurement Manager,po:PO-0043; grn:GRN-0043; contract:C-005; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0094,Approve,,5393.54,5393.54,Procurement Manager,po:PO-0047; grn:GRN-0047; contract:C-026; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0104,Escalate,E03,18669.41,,Finance Controller,po:PO-0056; grn:GRN-0056; contract:C-011; policy:P08,The unit_price field cannot be read on the scanned invoice.
+INV-0106,Escalate,E04,10392.28,,Finance Controller,po:PO-0051; grn:GRN-0051; contract:C-012; grn_line:GRL-00145; policy:P08,"Scheduled service (ITM-029): 20 of 34 received, balance delivery pending, full quantity invoiced."
+INV-0113,Escalate,E02,17149.19,,Finance Controller,po:PO-0059; grn:GRN-0059; contract:C-011; policy:P08,Invoice adds a freight and handling surcharge that is not in the purchase order or the contract.
+INV-0117,Escalate,E01,51696.42,,CFO,po:PO-0060; grn:GRN-0060; contract:C-005; po_line:POL-00169; policy:P02,Price variance for Network maintenance (ITM-041) sits on the 1% tolerance boundary.
+INV-0121,Dispute,D06,3431.17,3163.11,Procurement Manager,po:PO-0063; grn:GRN-0063; contract:C-005; item:ITM-039; policy:P07,Tax rate billed for Help desk support (ITM-039) differs from the item master.
+INV-0125,Reject,D08,5321.76,0.0,Procurement Manager,po:PO-0005; policy:P01,"Invoice cites PO-0005, which belongs to another vendor."
+INV-0132,Approve,,6452.22,6452.22,Procurement Manager,po:PO-0064; grn:GRN-0064; contract:C-022; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0137,Dispute,D01,2645.17,2391.83,Procurement Manager,po:PO-0071; grn:GRN-0071; contract:C-027; po_line:POL-00201; policy:P02,Unit price for Shrink film (ITM-009) is more than 1% above the contract rate.
+INV-0144,Approve,,2332.55,2332.55,Procurement Manager,po:PO-0078; grn:GRN-0078; contract:C-001; po_line:POL-00220; policy:P02,Unit price for Cocoa powder (ITM-005) is above contract but within the 1% tolerance.
+INV-0148,Approve,,8785.0,8785.0,Procurement Manager,po:PO-0074; grn:GRN-0074; contract:C-023; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0159,Dispute,D05,12495.71,11745.42,Finance Controller,po:PO-0081; grn:GRN-0081; contract:C-018; policy:P01,Quantity crosses the volume-discount threshold but the discount was not applied.
+INV-0164,Approve,,7703.75,7703.75,Procurement Manager,po:PO-0080; grn:GRN-0080; contract:C-024-A1; policy:P06,"Price is above the PO price because amendment C-024-A1 took effect on 2026-06-10, before the invoice date."
+INV-0173,Hold,D04,37963.01,,Finance Controller,po:PO-0091; grn:GRN-0091; contract:C-002; policy:P06,"Contract C-002 ended on 2026-05-21, before the purchase order date."
+INV-0174,Approve,,15706.66,15706.66,Finance Controller,po:PO-0082; grn:GRN-0082; contract:C-003; policy:P01,Price is below the PO price because the contract volume discount applies at this quantity.
+INV-0175,Approve,,7949.07,7949.07,Procurement Manager,po:PO-0089; grn:GRN-0089; contract:C-006; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0176,Dispute,D07,57768.87,53564.94,CFO,po:PO-0088; grn:GRN-0088; contract:C-012-A1; policy:P06,Invoice uses the rate from the superseded contract version; amendment C-012-A1 lowered it from 2026-06-18.
+INV-0177,Dispute,D01,4216.59,3929.37,Procurement Manager,po:PO-0086; grn:GRN-0086; contract:C-013; po_line:POL-00243; policy:P02,Unit price for Wheat flour (ITM-001) is more than 1% above the contract rate.
+INV-0182,Dispute,D07,3299.21,3059.83,Procurement Manager,po:PO-0088; grn:GRN-0088; contract:C-012-A1; policy:P06,Invoice uses the rate from the superseded contract version; amendment C-012-A1 lowered it from 2026-06-18.
+INV-0189,Reject,D08,20560.89,0.0,Finance Controller,po:PO-0042; policy:P01,"Invoice cites PO-0042, which belongs to another vendor."
+INV-0190,Dispute,D02,12743.83,11265.01,Finance Controller,po:PO-0095; grn:GRN-0095; contract:C-013; grn_line:GRL-00266; policy:P02,Invoiced quantity for Refined sugar (ITM-002) is 183 but only 155 were received and the receipt is closed.
+INV-0196,Reject,D08,2455.74,0.0,Procurement Manager,policy:P01,Invoice cites no purchase order.
+INV-0205,Approve,,10824.13,10824.13,Finance Controller,po:PO-0108; grn:GRN-0108; contract:C-027; policy:P01,Price is below the PO price because the contract volume discount applies at this quantity.
+INV-0206,Escalate,E02,4496.93,,Procurement Manager,po:PO-0104; grn:GRN-0104; contract:C-012-A1; policy:P08,Invoice adds a freight and handling surcharge that is not in the purchase order or the contract.
+INV-0213,Approve,,25739.68,25739.68,Finance Controller,po:PO-0108; grn:GRN-0108; contract:C-027; policy:P01,Price is below the PO price because the contract volume discount applies at this quantity.
+INV-0221,Hold,D04,37782.77,,Finance Controller,po:PO-0113; grn:GRN-0113; contract:C-005; policy:P06,"Contract C-005 ended on 2026-06-30, before the purchase order date."
+INV-0231,Approve,,4091.85,4091.85,Procurement Manager,po:PO-0114; grn:GRN-0114; contract:C-004-A1; policy:P06,"Price is above the PO price because amendment C-004-A1 took effect on 2026-08-13, before the invoice date."
+INV-0249,Hold,D04,8613.15,,Procurement Manager,po:PO-0125; grn:GRN-0125; contract:C-013; policy:P06,"Contract C-013 ended on 2026-07-30, before the purchase order date."
+INV-0250,Dispute,D05,23799.86,22595.49,Finance Controller,po:PO-0126; grn:GRN-0126; contract:C-003; policy:P01,Quantity crosses the volume-discount threshold but the discount was not applied.
+INV-0259,Approve,,10037.0,10037.0,Finance Controller,po:PO-0134; grn:GRN-0134; contract:C-021-A1; po_line:POL-00370; policy:P02,Unit price for Engine oil (ITM-021) is above contract but within the 1% tolerance.
+INV-0261,Dispute,D07,46748.65,43002.15,Finance Controller,po:PO-0127; grn:GRN-0127; contract:C-015-A1; policy:P06,Invoice uses the rate from the superseded contract version; amendment C-015-A1 lowered it from 2026-09-27.
+INV-0262,Approve,,4226.29,4226.29,Procurement Manager,po:PO-0129; grn:GRN-0129; contract:C-030-A1; policy:P06,"Price is above the PO price because amendment C-030-A1 took effect on 2026-09-24, before the invoice date."
+INV-0283,Reject,D03,3248.99,0.0,Procurement Manager,invoice:INV-0251; policy:P05,Duplicate of paid invoice INV-0251 (same vendor and invoice number).
+INV-0285,Approve,,6426.97,6426.97,Procurement Manager,po:PO-0143; grn:GRN-0143; contract:C-008; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
+INV-0293,Approve,,3209.88,3209.88,Procurement Manager,po:PO-0146; grn:GRN-0146; contract:C-021-A1; policy:P01,"Invoice matches the purchase order, goods receipt and contract."
