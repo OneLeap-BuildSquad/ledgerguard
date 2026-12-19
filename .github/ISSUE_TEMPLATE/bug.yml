@@ -1,0 +1,30 @@
+name: Mistake in the project files
+description: Something is wrong in the data, docs or scoring script.
+title: "[Fix] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: >-
+        Stuck on your own code? Please ask in the Discord help forum.
+        Never paste an API key here.
+  - type: dropdown
+    id: area
+    attributes:
+      label: Where is the problem?
+      options: [Data, Docs, Scoring script, Reference code, Weekly task, Other]
+    validations:
+      required: true
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+      description: Include the file name or invoice number.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect?
+    validations:
+      required: true

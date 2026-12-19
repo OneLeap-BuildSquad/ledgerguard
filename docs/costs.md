@@ -7,7 +7,7 @@ costs under control.
 
 | Where | Key | Who pays | Limit |
 | --- | --- | --- | --- |
-| Your local work | Your own key in `.env` | You | Set your own limit (see below) |
+| Your own build, in your fork | Your own key in `.env` | You | Set your own limit (see below) |
 | Pull request CI | None | Nobody | No paid calls allowed |
 | Evals on `main` | `LLM_API_KEY` repository secret | The project | Hard cap of 50 USD a month |
 
@@ -25,6 +25,7 @@ costs under control.
 - Cache model responses locally while you iterate, and don't commit the cache.
 - Use OCR or text extraction for scanned PDFs once, then reuse the result.
 - Use a smaller model for simple steps and keep the larger one for hard decisions.
+- Work out your cost per invoice (run cost divided by invoices) and post it with your weekly score.
 - Score with `python evals/run_evals.py --predictions my_run.csv`. Scoring itself is free.
 
 ## CI rules
