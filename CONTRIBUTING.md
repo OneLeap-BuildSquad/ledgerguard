@@ -7,4 +7,4 @@
 - Never commit .env files, API keys, generated data or notebooks with outputs.
 - Use your own API key with a spending limit. Never add paid API calls to CI.
 - Reviews within 48 hours. Squad leads cover each other across time zones.
-- Questions go to Discord or Discussions, not to issue comments.
+- Questions go to Discord not to issue comments.
