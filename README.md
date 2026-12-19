@@ -26,7 +26,7 @@ Get the data: see data/README.md. There is no starter code.
 - Never commit `.env`, API keys, `data/out/` or notebooks with outputs.
 - Agent code under `src/` must never read `evals/golden_set.csv` or import from `evals/`.
 - Found a leaked key or a security problem? Follow [SECURITY.md](SECURITY.md). Don't open a public issue.
-- Questions go to Discord or GitHub Discussions, not to issue comments.
+- Questions go to Discord not to issue comments.
 
 ## License
 
