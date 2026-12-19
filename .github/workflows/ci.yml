@@ -36,8 +36,8 @@ jobs:
           exit $fail
       - name: Agent code must not use evals/ or source_of_truth.db
         run: |
-          if grep -rEn "(from|import)[[:space:]]+evals|source_of_truth\.db" src/; then
-            echo "::error::src/ must not import from evals/ or read source_of_truth.db"; exit 1
+          if grep -rEn "(from|import)[[:space:]]+evals|source_of_truth\.db" src/ reference/ --include="*.py"; then
+            echo "::error::src/ and reference/ must not import from evals/ or read source_of_truth.db"; exit 1
           fi
 
   tests:
