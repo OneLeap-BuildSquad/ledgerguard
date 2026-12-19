@@ -1,7 +1,7 @@
 # Data
 
 LedgerGuard uses one shared, synthetic dataset for the fictional company Halden
-Group. Everyone works on the same files, so scores are comparable.
+Group. Everyone builds their own system on the same files, so scores are comparable.
 
 The data is **not stored in this repository**. Download it once from the project's
 GitHub Releases page and unzip it at the repository root.
@@ -34,7 +34,7 @@ ls data/out/docs       # contracts  invoices  policies  manifest.csv
 ## What you do not get
 
 - **No starter code.** You get the data, the documents and the scoreboard. You write the system.
-- **No answers for the other 250 invoices.** Maintainers keep them as a held-out test set and publish scores on it.
+- **No answers for the other 250 invoices.** Maintainers keep them as a held-out test set for the end of the project.
 - **No contract or policy tables.** Prices, discounts, validity, payment terms and rules exist only inside the PDFs.
 
 ## Rules
