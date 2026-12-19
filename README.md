@@ -4,7 +4,7 @@ LedgerGuard – A multi-agent AI system for secure, controlled enterprise workfl
 Get the data: see data/README.md. There is no starter code.
 ## How to join
 
-1. **Say hello.** Join our Discord: https://discord.gg/WRrwReupj. Tell us your GitHub username and
+1. **Say hello.** Join our Discord: https://discord.gg/VgGEagER6C. Tell us your GitHub username and
    which squad you'd like to join: agents, retrieval, control, ingestion, tools or common.
 2. **Get access.** A maintainer adds you to the OneLeap-BuildSquad GitHub organisation and
    your squad's team. Until then you can fork the repo and open pull requests from your fork.
